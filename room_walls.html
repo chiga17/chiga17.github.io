@@ -25,7 +25,7 @@
   <div class="desk">T: вид сверху, F: мебель, R: сброс</div>
 </div>
 <div id="buttons">
-  <button id="bTop">сверху</button><button id="bFurn">мебель</button><button id="bTex">фото</button><button id="bReset">сброс</button>
+  <button id="bTop">сверху</button><button id="bFurn">мебель</button><button id="bReset">сброс</button>
 </div>
 <div id="stick"><div id="knob"></div></div>
 <div id="lift"><button id="bUp">вверх</button><button id="bDown">вниз</button></div>
@@ -104,10 +104,9 @@ function topView() {
   yaw = 0; pitch = -1.57;
 }
 function toggleFurniture() { furniture.visible = !furniture.visible; $("bFurn").classList.toggle("off", !furniture.visible); }
-function togglePhoto() { photoOn = !photoOn; for (const s of surfaces) s.mesh.material = photoOn ? s.photo : s.flat; $("bTex").classList.toggle("off", !photoOn); }
+function togglePhoto() { photoOn = !photoOn; for (const s of surfaces) s.mesh.material = photoOn ? s.photo : s.flat; }
 for (const s of surfaces) s.mesh.material = s.flat;
-$("bTex").classList.add("off");
-$("bTop").onclick = topView; $("bFurn").onclick = toggleFurniture; $("bTex").onclick = togglePhoto; $("bReset").onclick = reset;
+$("bTop").onclick = topView; $("bFurn").onclick = toggleFurniture; $("bReset").onclick = reset;
 reset();
 
 addEventListener("resize", () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
