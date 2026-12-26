@@ -3,10 +3,10 @@
   <channel>
     <title>Vladimir Chigarev</title>
     <link>https://chiga17.dev/en/index.html</link>
-    <description></description>
+    <description>PhD in applied mathematics and software developer. This site collects education, work experience, and small projects.&#xA;Education and Science Experience Mini-Projects 3D Room Walkthrough A coarse 3D room model built from a few phone photos. The project page opens the model, and you can walk through it.&#xA;Project page</description>
     <generator>Hugo</generator>
     <language>en-US</language>
-    <lastBuildDate>Wed, 19 Feb 2025 01:13:55 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:00:00 +0100</lastBuildDate>
     <atom:link href="https://chiga17.dev/en/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Education and Science</title>
@@ -27,7 +27,14 @@
       <link>https://chiga17.dev/en/mini-projects/index.html</link>
       <pubDate>Wed, 19 Feb 2025 01:13:55 +0100</pubDate>
       <guid>https://chiga17.dev/en/mini-projects/index.html</guid>
-      <description>Receipt Printing for Cafés A project for automating receipt printing for orders from various delivery services: Yandex.Delivery, EK DELIVERY, Delivery Club, and the café’s own website.&#xA;Main challenges:&#xA;Understanding printer control with limited documentation. Exploring delivery service APIs without official documentation. Unifying diverse APIs into a single structure. Tools &amp; Technologies: DevTools, REST API, encodings, Python, escpos, wxPython, unittest&#xA;Patient Registry A web application for registering ophthalmologists and maintaining a database of patients undergoing surgical treatment.</description>
+      <description>3D Room Walkthrough A coarse 3D room model built from a few phone photos and depth maps. The project page opens the model, and you can walk through it.&#xA;Project page&#xA;Tools &amp; Technologies: Python, YOLO depth, Depth Anything V2, Three.js&#xA;Receipt Printing for Cafés A project for automating receipt printing for orders from various delivery services: Yandex.Delivery, EK DELIVERY, Delivery Club, and the café’s own website.</description>
+    </item>
+    <item>
+      <title>3D room</title>
+      <link>https://chiga17.dev/en/room3d/index.html</link>
+      <pubDate>Sat, 26 Dec 2026 11:00:00 +0100</pubDate>
+      <guid>https://chiga17.dev/en/room3d/index.html</guid>
+      <description>A coarse room model from a few phone photos. The camera stayed in place and only turned.&#xA;Open the model&#xA;On a computer: click, mouse, WASD. On a phone: swipe and the joystick.&#xA;How it was built First, an occupancy map from depth.</description>
     </item>
   </channel>
 </rss>

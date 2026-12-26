@@ -22,8 +22,15 @@
     <xhtml:link rel="alternate" hreflang="en-US" href="https://chiga17.dev/en/mini-projects/index.html" />
   </url>
   <url>
+    <loc>https://chiga17.dev/en/room3d/index.html</loc>
+    <lastmod>2026-12-26T11:00:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chiga17.dev/room3d/index.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chiga17.dev/room3d/index.html" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://chiga17.dev/en/room3d/index.html" />
+  </url>
+  <url>
     <loc>https://chiga17.dev/en/index.html</loc>
-    <lastmod>2025-02-19T01:13:55+01:00</lastmod>
+    <lastmod>2026-12-26T11:00:00+01:00</lastmod>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://chiga17.dev/index.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://chiga17.dev/index.html" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://chiga17.dev/en/index.html" />

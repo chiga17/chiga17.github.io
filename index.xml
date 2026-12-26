@@ -3,10 +3,10 @@
   <channel>
     <title>Владимир Чигарёв</title>
     <link>https://chiga17.dev/index.html</link>
-    <description></description>
+    <description>Кандидат наук по прикладной математике и разработчик. На этом сайте собраны образование, опыт работы и небольшие проекты.&#xA;Образование и наука Опыт работы Мини-проекты 3D-прогулка по комнате Грубая 3D-модель комнаты по нескольким фото с телефона. Можно открыть страницу проекта и пройтись по модели.&#xA;Страница проекта</description>
     <generator>Hugo</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 19 Feb 2025 01:13:55 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:00:00 +0100</lastBuildDate>
     <atom:link href="https://chiga17.dev/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Образование и наука</title>
@@ -27,7 +27,14 @@
       <link>https://chiga17.dev/mini-projects/index.html</link>
       <pubDate>Wed, 19 Feb 2025 01:13:55 +0100</pubDate>
       <guid>https://chiga17.dev/mini-projects/index.html</guid>
-      <description>Печать чеков для кафе Проект для автоматизации печати чеков с заказами из различных сервисов доставки: Яндекс.Доставка, ЕК ДОСТАВКА, Delivery Club, собственный сайт кафе.&#xA;Основные задачи:&#xA;Разобраться с управлением принтером при ограниченной документации. Исследовать API сервисов доставки без официальной документации. Унифицировать разнородные API в единую структуру. Инструменты и технологии: DevTools, REST API, encodings, Python, escpos, wxPython, unittest&#xA;Регистр пациентов Веб-приложение для регистрации врачей-офтальмологов и ведения базы данных пациентов, проходящих хирургическое лечение.</description>
+      <description>3D-прогулка по комнате Грубая 3D-модель комнаты, собранная из нескольких фото с телефона и карт глубины. Можно открыть страницу проекта и пройтись по модели.&#xA;Страница проекта&#xA;Инструменты и технологии: Python, YOLO depth, Depth Anything V2, Three.js&#xA;Печать чеков для кафе Проект для автоматизации печати чеков с заказами из различных сервисов доставки: Яндекс.Доставка, ЕК ДОСТАВКА, Delivery Club, собственный сайт кафе.</description>
+    </item>
+    <item>
+      <title>3D-комната</title>
+      <link>https://chiga17.dev/room3d/index.html</link>
+      <pubDate>Sat, 26 Dec 2026 11:00:00 +0100</pubDate>
+      <guid>https://chiga17.dev/room3d/index.html</guid>
+      <description>Грубая модель комнаты по нескольким фото с телефона. Камера стояла на месте и только поворачивалась.&#xA;Открыть модель&#xA;На компьютере: клик, мышь, WASD. На телефоне: свайп и джойстик.&#xA;Как собиралась Сначала карта занятости по глубине.</description>
     </item>
   </channel>
 </rss>
