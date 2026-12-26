@@ -34,7 +34,7 @@
       <link>https://chiga17.dev/en/room3d/index.html</link>
       <pubDate>Sat, 26 Dec 2026 11:00:00 +0100</pubDate>
       <guid>https://chiga17.dev/en/room3d/index.html</guid>
-      <description>A coarse room model from a few phone photos. The camera stayed in place and only turned.&#xA;Open the model&#xA;On a computer: click, mouse, WASD. On a phone: swipe and the joystick.&#xA;How it was built First, an occupancy map from depth.</description>
+      <description>A coarse room model from a few phone photos. The camera stayed in place and only turned.&#xA;Point cloud Room&#xA;On a computer: click, mouse, WASD. On a phone: swipe and the joystick.&#xA;How the model was built</description>
     </item>
   </channel>
 </rss>
